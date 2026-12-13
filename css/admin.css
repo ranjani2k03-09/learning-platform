@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #F5F6FC;
+    color: #202033;
+}
+
+/* SIDEBAR */
+
+.admin-sidebar {
+    width: 250px;
+    height: 100vh;
+    background: linear-gradient(180deg, #6655D9, #3979E8);
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 30px 20px;
+}
+
+.admin-sidebar h2 {
+    font-size: 21px;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+.admin-sidebar h2 span {
+    display: block;
+    font-size: 14px;
+    color: #DCD8FF;
+}
+
+.admin-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-sidebar nav a {
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.admin-sidebar nav a:hover,
+.admin-sidebar nav a.active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#adminLogout {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    width: calc(100% - 40px);
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #6655D9;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* MAIN CONTENT */
+
+.admin-main {
+    margin-left: 250px;
+    padding: 35px;
+}
+
+/* TOP HEADER */
+
+.admin-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.admin-topbar h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.admin-topbar p {
+    color: #777;
+}
+
+.admin-profile {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* STATISTICS */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.admin-stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #6655D9;
+    transition: 0.3s;
+}
+
+.admin-stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.admin-stat-card h3 {
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.admin-stat-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #6655D9;
+}
+
+/* SECTIONS */
+
+.admin-section {
+    margin-bottom: 40px;
+}
+
+.admin-section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* MANAGEMENT CARDS */
+
+.admin-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.admin-actions a {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #202033;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.admin-actions a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(102, 85, 217, 0.12);
+}
+
+.admin-actions span {
+    font-size: 30px;
+}
+
+.admin-actions h3 {
+    margin: 15px 0 8px;
+    color: #6655D9;
+}
+
+.admin-actions p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* OVERVIEW */
+
+.overview-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.overview-card h3 {
+    color: #6655D9;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .admin-sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .admin-sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #adminLogout {
+        position: static;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .admin-main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .admin-topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-actions {
+        grid-template-columns: 1fr;
+    }
+
+}

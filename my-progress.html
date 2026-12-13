@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Progress | SkillUp</title>
+
+    <link rel="stylesheet" href="css/progress.css">
+</head>
+
+<body>
+
+<header class="progress-header">
+    <h2>SkillUp</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quizzes</a>
+        <a href="my-progress.html" class="active">My Progress</a>
+    </nav>
+</header>
+
+<main class="progress-container">
+
+    <section class="progress-hero">
+        <h1>My Learning Progress</h1>
+        <p>Track your achievements and keep growing every day.</p>
+    </section>
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <h3>Total Quizzes</h3>
+            <p id="totalQuizzes">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Average Score</h3>
+            <p id="averageScore">0%</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Best Score</h3>
+            <p id="bestScore">0%</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Enrolled Courses</h3>
+            <p id="totalCourses">0</p>
+        </div>
+
+    </section>
+
+    <section class="progress-section">
+        <h2>Quiz Performance</h2>
+        <div id="performanceList">
+            <p class="empty-message">No quiz attempts yet. Complete a quiz to see your progress!</p>
+        </div>
+    </section>
+
+    <section class="progress-section">
+        <h2>Quiz History</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Score</th>
+                        <th>Percentage</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="quizHistoryBody">
+                    <tr>
+                        <td colspan="4">No quiz history available.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="progress-section">
+        <h2>Course Progress</h2>
+        <div id="courseProgressList">
+            <p class="empty-message">No enrolled courses yet.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 SkillUp Learning Platform. Learn Smarter. Grow Faster.</p>
+</footer>
+
+<script src="data/courses.js"></script>
+<script src="js/progress.js"></script>
+
+</body>
+</html>

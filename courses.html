@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Courses | SkillUp</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+
+<header class="courses-header">
+    <a href="dashboard.html" class="brand">🎓 SkillUp</a>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="my-progress.html">My Progress</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <a href="dashboard.html" class="back-dashboard">
+        My Dashboard
+    </a>
+</header>
+
+<main class="courses-page">
+
+    <section class="courses-hero">
+        <span>EXPLORE YOUR POTENTIAL</span>
+        <h1>Discover Your Next Skill</h1>
+        <p>
+            Explore courses, learn at your own pace
+            and build skills for your future.
+        </p>
+    </section>
+
+    <section class="course-explorer">
+
+        <div class="course-heading">
+            <div>
+                <h2>Explore Courses</h2>
+                <p>Find the right course for your learning journey.</p>
+            </div>
+
+            <span id="courseCount">6 Courses</span>
+        </div>
+
+        <div class="course-controls">
+
+            <input
+                type="search"
+                id="courseSearch"
+                placeholder="🔍 Search courses..."
+            >
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="Programming">Programming</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+
+        </div>
+
+        <div class="course-grid" id="courseGrid">
+            <!-- Courses are loaded using JavaScript -->
+        </div>
+
+        <p id="noCourses" class="no-courses" hidden>
+            No courses found. Try another search.
+        </p>
+
+    </section>
+
+    <section class="enrolled-section">
+        <h2>My Enrolled Courses</h2>
+        <p>Courses you have joined will appear here.</p>
+
+        <div id="enrolledCourses" class="enrolled-list"></div>
+    </section>
+
+</main>
+
+<footer class="courses-footer">
+    <p>© 2026 SkillUp Learning Platform. All rights reserved.</p>
+</footer>
+
+<script src="data/courses.js"></script>
+<script src="js/courses.js"></script>
+
+</body>
+</html>

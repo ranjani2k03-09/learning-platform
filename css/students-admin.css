@@ -1,0 +1,121 @@
+/* STUDENT MANAGEMENT */
+
+.student-summary {
+    margin-bottom: 30px;
+}
+
+.student-summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #6655D9;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    max-width: 350px;
+}
+
+.student-summary-card h3 {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.student-summary-card p {
+    color: #6655D9;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* SEARCH BAR */
+
+.student-management {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.student-search {
+    margin-bottom: 25px;
+}
+
+.student-search input {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.student-search input:focus {
+    border-color: #6655D9;
+}
+
+/* TABLE */
+
+.student-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.student-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.student-table-container th {
+    background: #F0EEFF;
+    color: #6655D9;
+    padding: 16px;
+    text-align: left;
+}
+
+.student-table-container td {
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+.student-table-container tr:hover {
+    background: #FAF9FF;
+}
+
+/* DELETE BUTTON */
+
+.delete-student-btn {
+    background: #FFE8E8;
+    color: #D93636;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.delete-student-btn:hover {
+    background: #FFD2D2;
+}
+
+/* EMPTY MESSAGE */
+
+#noStudents {
+    color: #888;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .student-management {
+        padding: 15px;
+    }
+
+    .student-summary-card {
+        max-width: 100%;
+    }
+
+}

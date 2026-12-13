@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz & Assessment | SkillUp</title>
+
+    <!-- QUIZ CSS -->
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="quiz-header">
+
+        <a href="dashboard.html" class="back-link">
+            ← Dashboard
+        </a>
+
+        <div class="quiz-brand">
+            <span>📝</span>
+            <h2>SkillUp Quiz</h2>
+        </div>
+
+        <a href="courses.html" class="courses-link">
+            My Courses
+        </a>
+
+    </header>
+
+
+    <!-- MAIN CONTAINER -->
+    <main class="quiz-container">
+
+        <!-- WELCOME SECTION -->
+        <section class="quiz-welcome" id="quizWelcome">
+
+            <span class="welcome-icon">🎯</span>
+
+            <h1>Test Your Knowledge!</h1>
+
+            <p>
+                Challenge yourself, practise your skills
+                and track your learning progress.
+            </p>
+
+            <h2>Select Your Subject</h2>
+
+            <!-- SUBJECT SELECTION -->
+            <div class="subject-grid">
+
+                <button class="subject-card" data-subject="python">
+                    <span>🐍</span>
+                    <h3>Python</h3>
+                    <p>10 Questions</p>
+                </button>
+
+                <button class="subject-card" data-subject="java">
+                    <span>☕</span>
+                    <h3>Java</h3>
+                    <p>10 Questions</p>
+                </button>
+
+                <button class="subject-card" data-subject="html">
+                    <span>🌐</span>
+                    <h3>HTML</h3>
+                    <p>10 Questions</p>
+                </button>
+
+                <button class="subject-card" data-subject="css">
+                    <span>🎨</span>
+                    <h3>CSS</h3>
+                    <p>10 Questions</p>
+                </button>
+
+                <button class="subject-card" data-subject="javascript">
+                    <span>⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>10 Questions</p>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ SECTION -->
+        <section class="quiz-area" id="quizArea" hidden>
+
+            <!-- QUIZ TOP BAR -->
+            <div class="quiz-topbar">
+
+                <div>
+                    <span class="small-label">SUBJECT</span>
+                    <h2 id="quizSubject">Python</h2>
+                </div>
+
+                <div class="timer-box">
+                    <span>⏱ Time Left</span>
+                    <h2 id="quizTimer">10:00</h2>
+                </div>
+
+            </div>
+
+
+            <!-- PROGRESS -->
+            <div class="quiz-progress-info">
+
+                <span id="questionCounter">
+                    Question 1 of 10
+                </span>
+
+                <span id="questionPercentage">
+                    10%
+                </span>
+
+            </div>
+
+            <div class="quiz-progress-track">
+                <div id="quizProgressFill"></div>
+            </div>
+
+
+            <!-- QUESTION -->
+            <div class="question-card">
+
+                <h2 id="questionText">
+                    Loading question...
+                </h2>
+
+                <!-- OPTIONS -->
+                <div id="optionsContainer" class="options-container">
+
+                    <!-- JavaScript adds options here -->
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION BUTTONS -->
+            <div class="quiz-navigation">
+
+                <button id="previousBtn" class="previous-btn" type="button">
+                    ← Previous
+                </button>
+
+                <button id="nextBtn" class="next-btn" type="button">
+                    Next →
+                </button>
+
+                <button id="submitQuizBtn" class="submit-btn" type="button" hidden>
+                    Submit Quiz
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULT SECTION -->
+        <section class="quiz-result" id="quizResult" hidden>
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p id="resultSubject">Python Quiz</p>
+
+            <div class="score-circle">
+                <h2 id="finalScore">0/10</h2>
+                <span>Your Score</span>
+            </div>
+
+            <div class="result-stats">
+
+                <div class="result-stat">
+                    <h3 id="correctAnswers">0</h3>
+                    <p>Correct</p>
+                </div>
+
+                <div class="result-stat">
+                    <h3 id="wrongAnswers">0</h3>
+                    <p>Incorrect</p>
+                </div>
+
+                <div class="result-stat">
+                    <h3 id="finalPercentage">0%</h3>
+                    <p>Percentage</p>
+                </div>
+
+            </div>
+
+            <div id="answerReview" class="answer-review">
+
+                <!-- JavaScript adds answer explanations here -->
+
+            </div>
+
+            <div class="result-buttons">
+
+                <button id="retryQuizBtn" type="button">
+                    🔄 Try Again
+                </button>
+
+                <a href="quiz.html">
+                    Choose Another Quiz
+                </a>
+
+                <a href="dashboard.html">
+                    Back to Dashboard
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="quiz-footer">
+        © 2026 SkillUp Learning Platform. All rights reserved.
+    </footer>
+
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="data/quiz-questions.js"></script>
+    <script src="js/quiz.js"></script>
+
+</body>
+</html>

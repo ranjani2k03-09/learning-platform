@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leaderboard | SkillUp</title>
+
+    <link rel="stylesheet" href="css/leaderboard.css">
+</head>
+
+<body>
+
+    <header class="leaderboard-header">
+        <a href="dashboard.html" class="logo">SkillUp</a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="courses.html">Courses</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="leaderboard.html" class="active">Leaderboard</a>
+        </nav>
+    </header>
+
+    <main class="leaderboard-container">
+
+        <section class="leaderboard-hero">
+            <h1>🏆 Leaderboard</h1>
+            <p>Learn more. Earn points. Celebrate achievements!</p>
+        </section>
+
+        <section class="points-card">
+            <h2>Your Learning Points</h2>
+            <p id="studentPoints">0</p>
+            <span>Keep learning to earn more points!</span>
+        </section>
+
+        <section class="leaderboard-section">
+
+            <h2>Top Students</h2>
+
+            <div class="leaderboard-table">
+
+                <div class="leaderboard-row table-heading">
+                    <span>Rank</span>
+                    <span>Student</span>
+                    <span>Points</span>
+                </div>
+
+                <div id="leaderboardList">
+                    <p class="empty-message">
+                        Loading leaderboard...
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="my-rank-card">
+            <h2>Your Ranking</h2>
+            <p id="studentRank">Not ranked yet</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SkillUp Learning Platform</p>
+    </footer>
+
+    <script src="js/leaderboard.js"></script>
+
+</body>
+</html>

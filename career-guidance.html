@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Guidance | SkillUp</title>
+
+    <link rel="stylesheet" href="css/career.css">
+</head>
+
+<body>
+
+    <header class="career-header">
+        <a href="dashboard.html" class="logo">SkillUp</a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="courses.html">Courses</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="career-guidance.html" class="active">Career Guidance</a>
+        </nav>
+    </header>
+
+    <main class="career-container">
+
+        <section class="career-hero">
+            <h1>Build Your Future With SkillUp</h1>
+            <p>Discover career paths, develop skills and prepare for your dream job.</p>
+        </section>
+
+        <!-- CAREER PATHS -->
+
+        <section class="career-section">
+            <h2>Explore Career Paths</h2>
+
+            <div class="career-grid" id="careerGrid">
+
+                <div class="career-card">
+                    <div class="career-icon">💻</div>
+                    <h3>Software Developer</h3>
+                    <p>Build applications, websites and software solutions.</p>
+                    <button onclick="showCareer('developer')">
+                        Explore Roadmap
+                    </button>
+                </div>
+
+                <div class="career-card">
+                    <div class="career-icon">🤖</div>
+                    <h3>AI Engineer</h3>
+                    <p>Develop intelligent systems using AI and machine learning.</p>
+                    <button onclick="showCareer('ai')">
+                        Explore Roadmap
+                    </button>
+                </div>
+
+                <div class="career-card">
+                    <div class="career-icon">📊</div>
+                    <h3>Data Scientist</h3>
+                    <p>Analyze data and discover meaningful insights.</p>
+                    <button onclick="showCareer('data')">
+                        Explore Roadmap
+                    </button>
+                </div>
+
+                <div class="career-card">
+                    <div class="career-icon">🌐</div>
+                    <h3>Web Developer</h3>
+                    <p>Create interactive and responsive websites.</p>
+                    <button onclick="showCareer('web')">
+                        Explore Roadmap
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ROADMAP -->
+
+        <section class="roadmap-section" id="roadmapSection" hidden>
+            <h2 id="roadmapTitle">Career Roadmap</h2>
+            <div id="roadmapContent"></div>
+        </section>
+
+        <!-- PLACEMENT PREPARATION -->
+
+        <section class="career-section">
+            <h2>Placement Preparation</h2>
+
+            <div class="preparation-grid">
+
+                <div class="preparation-card">
+                    <h3>🧠 Aptitude</h3>
+                    <p>Practice logical reasoning, mathematics and problem-solving.</p>
+                </div>
+
+                <div class="preparation-card">
+                    <h3>💻 Technical Skills</h3>
+                    <p>Improve programming, DSA, DBMS and computer fundamentals.</p>
+                </div>
+
+                <div class="preparation-card">
+                    <h3>🗣️ Communication</h3>
+                    <p>Develop English speaking and presentation skills.</p>
+                </div>
+
+                <div class="preparation-card">
+                    <h3>📄 Resume Building</h3>
+                    <p>Prepare a professional resume and showcase your projects.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SkillUp Learning Platform</p>
+    </footer>
+
+    <script src="js/career.js"></script>
+
+</body>
+</html>

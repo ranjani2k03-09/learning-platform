@@ -1,0 +1,176 @@
+/* REPORT STATISTICS */
+
+.report-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.report-card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    border-left: 5px solid #6655D9;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.report-card h3 {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.report-card p {
+    color: #6655D9;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* REPORT SECTIONS */
+
+.report-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.report-section h2 {
+    color: #25233A;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+/* SUBJECT PERFORMANCE */
+
+.subject-performance-card {
+    margin-bottom: 22px;
+}
+
+.subject-performance-card h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+    color: #444;
+}
+
+.performance-bar {
+    width: 100%;
+    height: 12px;
+    background: #EEEEF5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.performance-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6655D9, #3979E8);
+    border-radius: 20px;
+}
+
+.performance-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 7px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* ACTIVITY TABLE */
+
+.report-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.report-table th,
+.report-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.report-table th {
+    background: #F5F4FC;
+    color: #6655D9;
+}
+
+.report-table td {
+    color: #555;
+}
+
+.report-table tr:hover {
+    background: #FAFAFF;
+}
+
+/* EMPTY MESSAGE */
+
+#noReportData {
+    color: #888;
+    text-align: center;
+    padding: 20px;
+}
+
+/* PRINT BUTTON */
+
+#printReport {
+    padding: 13px 25px;
+    background: linear-gradient(135deg, #6655D9, #3979E8);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+#printReport:hover {
+    opacity: 0.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .report-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .report-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .report-section {
+        padding: 16px;
+    }
+}
+
+/* PRINT LAYOUT */
+
+@media print {
+    .admin-sidebar,
+    #printReport {
+        display: none !important;
+    }
+
+    .admin-main {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+
+    .report-section,
+    .report-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+}

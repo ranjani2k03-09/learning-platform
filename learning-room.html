@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Learning Room | SkillUp</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/learning.css">
+</head>
+<body>
+
+<header class="learning-header">
+    <a href="dashboard.html" class="learning-brand">🎓 SkillUp</a>
+
+    <div class="header-right">
+        <a href="courses.html">All Courses</a>
+        <a href="dashboard.html">Dashboard</a>
+    </div>
+</header>
+
+<main class="learning-layout">
+
+    <!-- COURSE SIDEBAR -->
+
+    <aside class="lesson-sidebar">
+
+        <a href="courses.html" class="back-courses">
+            ← Back to Courses
+        </a>
+
+        <h2 id="sidebarCourseTitle">Course Lessons</h2>
+        <p id="sidebarCourseCategory">Your learning journey</p>
+
+        <div class="course-progress-box">
+            <div class="progress-heading">
+                <span>Course Progress</span>
+                <strong id="progressPercent">0%</strong>
+            </div>
+
+            <div class="progress-bar">
+                <div id="courseProgressBar"></div>
+            </div>
+
+            <small id="completedCount">0 lessons completed</small>
+        </div>
+
+        <h3 class="lesson-list-heading">COURSE CONTENT</h3>
+
+        <div id="lessonList" class="lesson-list">
+            <!-- Lessons loaded using JavaScript -->
+        </div>
+
+    </aside>
+
+    <!-- MAIN LEARNING AREA -->
+
+    <section class="learning-content">
+
+        <div class="lesson-top">
+            <div>
+                <span class="lesson-label">CURRENT LESSON</span>
+                <h1 id="lessonTitle">Loading lesson...</h1>
+                <p id="lessonNumber">Lesson 1</p>
+            </div>
+
+            <span class="level-badge" id="courseLevel">Beginner</span>
+        </div>
+
+        <!-- VIDEO AREA -->
+
+        <div class="video-container" id="videoContainer">
+            <div class="video-placeholder">
+                <div class="play-icon">▶</div>
+                <h2>SkillUp Learning Video</h2>
+                <p>Video lessons can be added here.</p>
+                <small>Learning lesson content is available below.</small>
+            </div>
+        </div>
+
+        <!-- LESSON CONTENT -->
+
+        <div class="lesson-description">
+            <div class="content-tabs">
+                <button class="tab-btn active" data-tab="overview">
+                    Overview
+                </button>
+
+                <button class="tab-btn" data-tab="notes">
+                    Study Notes
+                </button>
+            </div>
+
+            <div id="overview" class="tab-content active">
+                <h2>About This Lesson</h2>
+                <p id="lessonDescription"></p>
+
+                <h3>What You Will Learn</h3>
+                <ul id="learningPoints"></ul>
+            </div>
+
+            <div id="notes" class="tab-content">
+                <h2>Study Notes</h2>
+                <div id="lessonNotes"></div>
+
+                <button id="downloadNotes" class="download-btn">
+                    ↓ Download Study Notes
+                </button>
+            </div>
+        </div>
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <button id="previousLesson" class="previous-btn">
+                ← Previous Lesson
+            </button>
+
+            <button id="completeLesson" class="complete-btn">
+                Mark as Completed ✓
+            </button>
+
+            <button id="nextLesson" class="next-btn">
+                Next Lesson →
+            </button>
+
+        </div>
+
+        <p id="learningMessage" class="learning-message"></p>
+
+    </section>
+
+</main>
+
+<script src="data/courses.js"></script>
+<script src="js/learning.js"></script>
+
+</body>
+</html>

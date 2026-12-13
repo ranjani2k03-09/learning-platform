@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports | Learning Platform</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/reports.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="admin-sidebar">
+
+        <h2>Learning Platform <span>Admin</span></h2>
+
+        <nav>
+            <a href="admin-dashboard.html">🏠 Dashboard</a>
+            <a href="manage-students.html">👨‍🎓 Students</a>
+            <a href="manage-courses.html">📚 Courses</a>
+            <a href="manage-quizzes.html">📝 Quizzes</a>
+            <a href="reports.html" class="active">📊 Reports</a>
+            <a href="../dashboard.html">↩ Student Dashboard</a>
+        </nav>
+
+        <button id="adminLogout">Logout</button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+
+            <div>
+                <h1>Reports Dashboard</h1>
+                <p>Learning Platform performance overview</p>
+            </div>
+
+            <div class="admin-profile">
+                <span>👤</span>
+                <strong>Administrator</strong>
+            </div>
+
+        </header>
+
+
+        <!-- STATISTICS -->
+        <section class="report-stats">
+
+            <div class="report-card">
+                <h3>Total Students</h3>
+                <p id="reportStudents">0</p>
+            </div>
+
+            <div class="report-card">
+                <h3>Total Courses</h3>
+                <p id="reportCourses">0</p>
+            </div>
+
+            <div class="report-card">
+                <h3>Quiz Attempts</h3>
+                <p id="reportAttempts">0</p>
+            </div>
+
+            <div class="report-card">
+                <h3>Average Score</h3>
+                <p id="reportAverage">0%</p>
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ PERFORMANCE -->
+        <section class="report-section">
+
+            <h2>Subject-wise Quiz Performance</h2>
+
+            <div id="subjectPerformance"></div>
+
+            <p id="noReportData" hidden>
+                No quiz attempts available yet.
+            </p>
+
+        </section>
+
+
+        <!-- RECENT ACTIVITY -->
+        <section class="report-section">
+
+            <h2>Recent Quiz Activity</h2>
+
+            <div class="report-table-container">
+
+                <table class="report-table">
+
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Score</th>
+                            <th>Percentage</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="reportActivityBody"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <button id="printReport">
+            Print Report
+        </button>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/reports.js"></script>
+
+</body>
+</html>

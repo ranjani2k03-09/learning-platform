@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Students | Learning Platform</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/students-admin.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="admin-sidebar">
+
+        <h2>Learning Platform <span>Admin</span></h2>
+
+        <nav>
+            <a href="admin-dashboard.html">🏠 Dashboard</a>
+            <a href="manage-students.html" class="active">👨‍🎓 Students</a>
+            <a href="manage-courses.html">📚 Courses</a>
+            <a href="manage-quizzes.html">📝 Quizzes</a>
+            <a href="reports.html">📊 Reports</a>
+            <a href="../dashboard.html">↩ Student Dashboard</a>
+        </nav>
+
+        <button id="adminLogout">Logout</button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+
+            <div>
+                <h1>Manage Students</h1>
+                <p>View and manage registered students</p>
+            </div>
+
+            <div class="admin-profile">
+                <span>👤</span>
+                <strong>Administrator</strong>
+            </div>
+
+        </header>
+
+
+        <!-- STUDENT STATISTICS -->
+        <section class="student-summary">
+
+            <div class="student-summary-card">
+                <h3>Total Registered Students</h3>
+                <p id="totalStudentCount">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH -->
+        <section class="student-management">
+
+            <div class="student-search">
+
+                <input
+                    type="text"
+                    id="studentSearch"
+                    placeholder="Search by student name or email..."
+                >
+
+            </div>
+
+
+            <!-- STUDENT TABLE -->
+            <div class="student-table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Student Name</th>
+                            <th>Email Address</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+
+                    </tbody>
+
+                </table>
+
+                <p id="noStudents" hidden>
+                    No registered students found.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/admin.js"></script>
+    <script src="../js/manage-students.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Quizzes | Learning Platform</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/manage-quizzes.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="admin-sidebar">
+
+        <h2>Learning Platform <span>Admin</span></h2>
+
+        <nav>
+            <a href="admin-dashboard.html">🏠 Dashboard</a>
+            <a href="manage-students.html">👨‍🎓 Students</a>
+            <a href="manage-courses.html">📚 Courses</a>
+            <a href="manage-quizzes.html" class="active">📝 Quizzes</a>
+            <a href="reports.html">📊 Reports</a>
+            <a href="../dashboard.html">↩ Student Dashboard</a>
+        </nav>
+
+        <button id="adminLogout">Logout</button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+            <div>
+                <h1>Manage Quizzes</h1>
+                <p>Create and manage quiz questions</p>
+            </div>
+
+            <div class="admin-profile">
+                <span>👤</span>
+                <strong>Administrator</strong>
+            </div>
+        </header>
+
+
+        <!-- QUIZ STATISTICS -->
+        <section class="quiz-admin-stats">
+
+            <div class="quiz-admin-card">
+                <h3>Total Subjects</h3>
+                <p id="totalQuizSubjects">0</p>
+            </div>
+
+            <div class="quiz-admin-card">
+                <h3>Total Questions</h3>
+                <p id="totalQuizQuestions">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- ADD QUESTION FORM -->
+        <section class="quiz-form-section">
+
+            <h2 id="quizFormHeading">Add New Question</h2>
+
+            <form id="addQuestionForm">
+
+                <select id="quizSubject" required>
+                    <option value="">Select Subject</option>
+                    <option value="Python">Python</option>
+                    <option value="Java">Java</option>
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                </select>
+
+                <textarea
+                    id="quizQuestion"
+                    placeholder="Enter your question"
+                    required
+                ></textarea>
+
+                <input type="text" id="option1" placeholder="Option 1" required>
+                <input type="text" id="option2" placeholder="Option 2" required>
+                <input type="text" id="option3" placeholder="Option 3" required>
+                <input type="text" id="option4" placeholder="Option 4" required>
+
+                <select id="correctAnswer" required>
+                    <option value="">Select Correct Answer</option>
+                    <option value="0">Option 1</option>
+                    <option value="1">Option 2</option>
+                    <option value="2">Option 3</option>
+                    <option value="3">Option 4</option>
+                </select>
+
+                <textarea
+                    id="questionExplanation"
+                    placeholder="Enter explanation"
+                ></textarea>
+
+                <button type="submit" id="questionSubmitBtn">
+                    Add Question
+                </button>
+
+                <button type="button" id="cancelQuestionEdit" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+            <p id="quizMessage"></p>
+
+        </section>
+
+
+        <!-- QUESTION LIST -->
+        <section class="quiz-list-section">
+
+            <div class="quiz-list-header">
+                <h2>All Questions</h2>
+
+                <input
+                    type="text"
+                    id="quizSearch"
+                    placeholder="Search questions..."
+                >
+            </div>
+
+            <div id="adminQuizList"></div>
+
+            <p id="noQuizQuestions" hidden>
+                No questions found.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../data/quiz-questions.js"></script>
+    <script src="../js/manage-quizzes.js"></script>
+
+</body>
+</html>

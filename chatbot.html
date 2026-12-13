@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillUp AI Assistant</title>
+
+    <!-- CHATBOT CSS -->
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="chat-header">
+
+        <a href="dashboard.html" class="back-link">
+            ← Dashboard
+        </a>
+
+        <div class="brand">
+
+            <span class="brand-icon">✦</span>
+
+            <div>
+                <h2>SkillUp AI</h2>
+                <p>Your Learning Assistant</p>
+            </div>
+
+        </div>
+
+        <button id="clearChat" class="clear-btn">
+            Clear Chat
+        </button>
+
+    </header>
+
+
+    <!-- MAIN CHAT CONTAINER -->
+    <main class="chat-container">
+
+        <!-- WELCOME SECTION -->
+        <section class="chat-welcome">
+
+            <div class="bot-avatar">🤖</div>
+
+            <h1>Hi! How can I help you?</h1>
+
+            <p>
+                Ask me about programming, studies,
+                quizzes or career guidance.
+            </p>
+
+        </section>
+
+
+        <!-- CHAT MESSAGES -->
+        <section id="chatMessages" class="chat-messages">
+
+            <div class="message bot-message">
+
+                <div class="message-avatar">🤖</div>
+
+                <div class="message-content">
+                    Hello! Welcome to SkillUp.
+                    What would you like to learn today?
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUGGESTED QUESTIONS -->
+        <section class="suggestions">
+
+            <button class="suggestion-btn">
+                Explain Python basics
+            </button>
+
+            <button class="suggestion-btn">
+                What is Java?
+            </button>
+
+            <button class="suggestion-btn">
+                Give me a quiz
+            </button>
+
+            <button class="suggestion-btn">
+                Career guidance
+            </button>
+
+        </section>
+
+
+        <!-- CHAT INPUT -->
+        <form id="chatForm" class="chat-input-area">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Ask your question..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit">
+                Send ➤
+            </button>
+
+        </form>
+
+
+        <!-- FOOTER NOTE -->
+        <p class="chat-note">
+            SkillUp AI demo assistant • Verify important information.
+        </p>
+
+    </main>
+
+
+    <!-- CHATBOT JAVASCRIPT -->
+    <script src="js/chatbot.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Courses | Learning Platform</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/manage-courses.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="admin-sidebar">
+
+        <h2>Learning Platform <span>Admin</span></h2>
+
+        <nav>
+            <a href="admin-dashboard.html">🏠 Dashboard</a>
+            <a href="manage-students.html">👨‍🎓 Students</a>
+            <a href="manage-courses.html" class="active">📚 Courses</a>
+            <a href="manage-quizzes.html">📝 Quizzes</a>
+            <a href="reports.html">📊 Reports</a>
+            <a href="../dashboard.html">↩ Student Dashboard</a>
+        </nav>
+
+        <button id="adminLogout">Logout</button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+
+            <div>
+                <h1>Manage Courses</h1>
+                <p>Add, edit and organize learning courses</p>
+            </div>
+
+            <div class="admin-profile">
+                <span>👤</span>
+                <strong>Administrator</strong>
+            </div>
+
+        </header>
+
+
+        <!-- COURSE STATISTICS -->
+        <section class="course-admin-stats">
+
+            <div class="course-admin-card">
+                <h3>Total Courses</h3>
+                <p id="totalAdminCourses">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- ADD COURSE FORM -->
+        <section class="course-form-section">
+
+            <h2>Add New Course</h2>
+
+            <form id="addCourseForm">
+
+                <input
+                    type="text"
+                    id="courseTitle"
+                    placeholder="Enter course title"
+                    required
+                >
+
+                <select id="courseCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="Artificial Intelligence">Artificial Intelligence</option>
+                    <option value="Data Science">Data Science</option>
+                </select>
+
+                <select id="courseLevel" required>
+                    <option value="">Select Level</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+
+                <input
+                    type="text"
+                    id="courseDuration"
+                    placeholder="Duration (e.g. 4 Weeks)"
+                    required
+                >
+
+                <textarea
+                    id="courseDescription"
+                    placeholder="Enter course description"
+                    required
+                ></textarea>
+
+                <button type="submit" id="courseSubmitBtn">
+                    Add Course
+                </button>
+
+                <button type="button" id="cancelCourseEdit" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+            <p id="courseMessage"></p>
+
+        </section>
+
+
+        <!-- COURSE LIST -->
+        <section class="course-list-section">
+
+            <div class="course-list-header">
+
+                <h2>All Courses</h2>
+
+                <input
+                    type="text"
+                    id="courseAdminSearch"
+                    placeholder="Search courses..."
+                >
+
+            </div>
+
+            <div id="adminCourseList" class="admin-course-grid"></div>
+
+            <p id="noAdminCourses" hidden>No courses found.</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../data/courses.js"></script>
+    <script src="../js/manage-courses.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+/* SKILLUP AI CHATBOT */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fc;
+    color: #202033;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.chat-header {
+    background: white;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.back-link {
+    color: #6655d9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    background: linear-gradient(135deg, #6655d9, #3979e8);
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 22px;
+}
+
+.brand h2 {
+    font-size: 21px;
+    color: #6655d9;
+}
+
+.brand p {
+    color: #777;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.clear-btn {
+    background: #f0edff;
+    color: #6655d9;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* CHAT CONTAINER */
+
+.chat-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+/* WELCOME */
+
+.chat-welcome {
+    text-align: center;
+    padding: 15px 10px 25px;
+}
+
+.bot-avatar {
+    width: 75px;
+    height: 75px;
+    margin: auto auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eeeaff;
+    border-radius: 50%;
+    font-size: 38px;
+}
+
+.chat-welcome h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+    color: #282342;
+}
+
+.chat-welcome p {
+    color: #777;
+    line-height: 1.6;
+}
+
+/* MESSAGES */
+
+.chat-messages {
+    min-height: 180px;
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 20px 5px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.message {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.message-avatar {
+    width: 38px;
+    height: 38px;
+    background: #eeeaff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.message-content {
+    max-width: 80%;
+    padding: 13px 17px;
+    border-radius: 12px;
+    line-height: 1.6;
+    background: #f1efff;
+}
+
+.user-message {
+    justify-content: flex-end;
+}
+
+.user-message .message-avatar {
+    display: none;
+}
+
+.user-message .message-content {
+    background: linear-gradient(135deg, #6655d9, #3979e8);
+    color: white;
+}
+
+/* SUGGESTIONS */
+
+.suggestions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.suggestion-btn {
+    background: white;
+    border: 1px solid #dcd6ff;
+    color: #6655d9;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.suggestion-btn:hover {
+    background: #6655d9;
+    color: white;
+}
+
+/* INPUT AREA */
+
+.chat-input-area {
+    display: flex;
+    gap: 10px;
+    background: #f5f6fc;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.chat-input-area input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 12px;
+    font-size: 15px;
+}
+
+.chat-input-area button {
+    background: linear-gradient(135deg, #6655d9, #3979e8);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.chat-input-area button:hover {
+    opacity: 0.9;
+}
+
+.chat-note {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .chat-header {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .chat-container {
+        width: 95%;
+        padding: 18px;
+        margin: 20px auto;
+    }
+
+    .chat-welcome h1 {
+        font-size: 22px;
+    }
+
+    .suggestions {
+        gap: 8px;
+    }
+
+    .suggestion-btn {
+        font-size: 12px;
+        padding: 9px 11px;
+    }
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | SkillUp</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="side-logo">
+            <img src="assets/images/logo.png" alt="SkillUp">
+            <span>SkillUp</span>
+        </a>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav class="side-nav">
+
+            <a href="dashboard.html" class="active">🏠 Dashboard</a>
+            <a href="courses.html">📚 My Courses</a>
+            <a href="my-progress.html">📊 My Progress</a>
+            <a href="quiz.html">📝 Quizzes</a>
+            <a href="certificates.html">🏆 Certificates</a>
+            <a href="leaderboard.html">🥇 Leaderboard</a>
+
+            <p class="menu-label">LEARNING</p>
+
+            <a href="chatbot.html">🤖 AI Assistant</a>
+            <a href="career-guidance.html">🚀 Career Guidance</a>
+            <a href="community.html">👥 Community</a>
+
+            <p class="menu-label">ACCOUNT</p>
+
+            <a href="profile.html">👤 My Profile</a>
+
+            <button id="logoutBtn" class="logout-link">
+                ↪ Logout
+            </button>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- HEADER -->
+        <header class="dashboard-header">
+
+            <button id="sidebarToggle" class="sidebar-toggle">
+                ☰
+            </button>
+
+            <div>
+                <h2>Student Dashboard</h2>
+                <p>Welcome to your learning space!</p>
+            </div>
+
+            <div class="student-info">
+                <div class="student-avatar" id="studentAvatar">S</div>
+                <span id="headerStudentName">Student</span>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-card">
+
+            <div>
+                <span>YOUR LEARNING JOURNEY</span>
+
+                <h1>
+                    Welcome back,
+                    <span id="studentName">Student</span>!
+                </h1>
+
+                <p>
+                    Keep learning, keep growing.
+                    Your future starts here.
+                </p>
+
+                <a href="courses.html" class="welcome-btn">
+                    Explore Courses →
+                </a>
+            </div>
+
+            <div class="welcome-emoji">🎓</div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📚</div>
+
+                <div>
+                    <p>Enrolled Courses</p>
+                    <h2 id="totalCourses">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📈</div>
+
+                <div>
+                    <p>Learning Progress</p>
+                    <h2 id="learningProgress">0%</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">📝</div>
+
+                <div>
+                    <p>Completed Quizzes</p>
+                    <h2 id="completedQuizzes">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">🏆</div>
+
+                <div>
+                    <p>Certificates</p>
+                    <h2 id="totalCertificates">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CONTINUE LEARNING -->
+        <section class="dashboard-section">
+
+            <div class="section-title">
+
+                <div>
+                    <h2>Continue Learning</h2>
+                    <p>Pick up where you left off.</p>
+                </div>
+
+                <a href="courses.html">View All →</a>
+
+            </div>
+
+            <!-- COURSES WILL LOAD USING JAVASCRIPT -->
+            <div class="dashboard-courses" id="dashboardCourses">
+
+                <p>Loading your courses...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOWER SECTION -->
+        <section class="dashboard-bottom">
+
+            <!-- RECENT ACTIVITY -->
+            <div class="activity-panel">
+
+                <h2>Recent Activity</h2>
+
+                <div class="activity-item">
+                    <span>📘</span>
+
+                    <div>
+                        <h4>Learning Journey</h4>
+                        <p>Continue learning your enrolled courses.</p>
+                    </div>
+                </div>
+
+                <div class="activity-item">
+                    <span>📝</span>
+
+                    <div>
+                        <h4>Quiz Practice</h4>
+                        <p>Test your knowledge with quizzes.</p>
+                    </div>
+                </div>
+
+                <div class="activity-item">
+                    <span>🎯</span>
+
+                    <div>
+                        <h4>Learning Goals</h4>
+                        <p>Stay consistent with your learning.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACCESS -->
+            <div class="quick-panel">
+
+                <h2>Quick Access</h2>
+
+                <a href="chatbot.html">
+                    🤖 Ask SkillUp AI
+                </a>
+
+                <a href="quiz.html">
+                    📝 Take a Quiz
+                </a>
+
+                <a href="career-guidance.html">
+                    🚀 Explore Careers
+                </a>
+
+                <a href="certificates.html">
+                    🏆 My Certificates
+                </a>
+
+                <a href="leaderboard.html">
+                    🥇 View Leaderboard
+                </a>
+
+                <a href="profile.html">
+                    👤 Update Profile
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            © 2026 SkillUp Learning Platform.
+            All rights reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="data/courses.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

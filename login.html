@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SkillUp</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-image">
+        <img src="assets/images/login-image.png" alt="Learning">
+        <h2>Welcome Back!</h2>
+        <p>Continue your learning journey with SkillUp.</p>
+    </div>
+
+    <div class="auth-form">
+        <a href="index.html" class="back-link">← Back to Home</a>
+
+        <h1>Login to SkillUp</h1>
+        <p class="subtitle">Welcome back! Enter your details.</p>
+
+        <form id="loginForm">
+
+            <label>Email Address</label>
+            <input type="email" id="loginEmail"
+                   placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword"
+                   placeholder="Enter your password" required>
+
+            <div class="forgot">
+                <a href="forgot-password.html">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="auth-btn">Login</button>
+
+            <p id="loginMessage" class="message"></p>
+        </form>
+
+        <p class="switch-page">
+            Don't have an account?
+            <a href="register.html">Create Account</a>
+        </p>
+    </div>
+
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

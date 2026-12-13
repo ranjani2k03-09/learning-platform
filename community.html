@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Community | SkillUp</title>
+
+    <link rel="stylesheet" href="css/community.css">
+</head>
+
+<body>
+
+    <header class="community-header">
+        <a href="dashboard.html" class="logo">SkillUp</a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="courses.html">Courses</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="community.html" class="active">Community</a>
+        </nav>
+    </header>
+
+    <main class="community-container">
+
+        <section class="community-hero">
+            <h1>👥 SkillUp Community</h1>
+            <p>Connect, Learn, Share and Grow Together.</p>
+        </section>
+
+        <!-- CREATE POST -->
+
+        <section class="create-post-card">
+
+            <h2>Start a Discussion</h2>
+
+            <form id="postForm">
+
+                <input
+                    type="text"
+                    id="postTitle"
+                    placeholder="Enter discussion title"
+                    maxlength="100"
+                    required
+                >
+
+                <select id="postCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Projects">Projects</option>
+                    <option value="Career">Career</option>
+                    <option value="Doubts">Doubts</option>
+                    <option value="General">General</option>
+                </select>
+
+                <textarea
+                    id="postContent"
+                    placeholder="What would you like to discuss?"
+                    rows="4"
+                    maxlength="1000"
+                    required
+                ></textarea>
+
+                <button type="submit">Publish Discussion</button>
+
+            </form>
+
+        </section>
+
+        <!-- DISCUSSION POSTS -->
+
+        <section class="discussion-section">
+
+            <div class="discussion-heading">
+                <h2>Recent Discussions</h2>
+
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Projects">Projects</option>
+                    <option value="Career">Career</option>
+                    <option value="Doubts">Doubts</option>
+                    <option value="General">General</option>
+                </select>
+            </div>
+
+            <div id="discussionList">
+
+                <p class="empty-message">
+                    Loading discussions...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SkillUp Learning Platform</p>
+    </footer>
+
+    <script src="js/community.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | SkillUp</title>
+
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+
+<body>
+
+    <header class="profile-header">
+        <a href="dashboard.html" class="logo">SkillUp</a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="courses.html">Courses</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="profile.html" class="active">My Profile</a>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+
+        <section class="profile-hero">
+            <h1>My Profile</h1>
+            <p>Manage your personal information and learning journey.</p>
+        </section>
+
+        <!-- PROFILE INFORMATION -->
+
+        <section class="profile-card">
+
+            <div class="profile-avatar" id="profileAvatar">S</div>
+
+            <h2 id="profileName">Student Name</h2>
+            <p id="profileEmail">student@example.com</p>
+
+            <button id="editProfileBtn">✏️ Edit Profile</button>
+
+        </section>
+
+        <!-- PERSONAL DETAILS -->
+
+        <section class="details-card">
+
+            <h2>Personal Information</h2>
+
+            <div class="details-grid">
+
+                <div class="detail-item">
+                    <label>Full Name</label>
+                    <p id="detailName">-</p>
+                </div>
+
+                <div class="detail-item">
+                    <label>Email Address</label>
+                    <p id="detailEmail">-</p>
+                </div>
+
+                <div class="detail-item">
+                    <label>Department</label>
+                    <p id="detailDepartment">Information Technology</p>
+                </div>
+
+                <div class="detail-item">
+                    <label>Account Type</label>
+                    <p>Student</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LEARNING STATISTICS -->
+
+        <section class="stats-section">
+
+            <h2>My Learning Statistics</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <h3 id="profileCourses">0</h3>
+                    <p>Enrolled Courses</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="profileQuizzes">0</h3>
+                    <p>Completed Quizzes</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="profileCertificates">0</h3>
+                    <p>Certificates</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EDIT PROFILE FORM -->
+
+        <section class="edit-section" id="editSection" hidden>
+
+            <h2>Edit Profile</h2>
+
+            <form id="profileForm">
+
+                <label for="editName">Full Name</label>
+                <input type="text" id="editName" required maxlength="60">
+
+                <label for="editEmail">Email Address</label>
+                <input type="email" id="editEmail" required disabled>
+
+                <div class="edit-actions">
+                    <button type="submit">Save Changes</button>
+                    <button type="button" id="cancelEditBtn">Cancel</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SkillUp Learning Platform</p>
+    </footer>
+
+    <script src="data/courses.js"></script>
+    <script src="js/profile.js"></script>
+
+</body>
+</html>
